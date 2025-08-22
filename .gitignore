@@ -370,3 +370,4 @@ healthchecksdb
 *.webp
 *.jpg
 *.gif
+/firebase-config.json
